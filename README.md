@@ -24,7 +24,7 @@ I was to design, verify and implement synthesizable VHDL modules and connect the
 
 ## Result
 
-The projects produced a complete system in which software PID control drives the motor through custom FPGA logic, with feedback from a quadrature sensor and the measured speed shown on a seven-segment display. I gained hands-on experience with the full development flow, from specification and simulation to integration and hardware testing.
+The projects produced a complete system in which software PID control drives the motor through custom FPGA logic, with feedback from a quadrature sensor and the measured speed shown on a seven-segment display. I gained hands-on experience with the full development flow, from specification and simulation to integration and hardware testing. The teachers were happy with the result and I made use of the experience to score good grades on my exams!
 
 ## Key Skills
 
