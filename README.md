@@ -2,6 +2,10 @@
 
 Course IN3160/IN4160, University of Oslo
 
+| Skjermbilde | Demonstrasjon |
+|:---:|:---:|
+| <img src="fpga%207seg%20motor.png" alt="Skjermbilde av oppsettet" width="400"> | <img src="fpga%20motorstyring.gif" alt="Motorstyringen i bruk" width="400"> |
+
 ## Situation
 
 Through a series of lab projects, I developed digital systems on FPGA (Xilinx Zynq-7000, ZedBoard), progressing from basic logic to an integrated System-on-Chip (SoC) in which an ARM processor and custom FPGA logic work together to regulate the speed of a motor.
