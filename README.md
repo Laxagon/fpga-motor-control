@@ -4,7 +4,7 @@ Course IN3160/IN4160, University of Oslo
 
 | Skjermbilde | Demonstrasjon |
 |:---:|:---:|
-| <img src="fpga%207seg%20motor.png" alt="Skjermbilde av oppsettet" width="400"> | <img src="fpga%20motorstyring.gif" alt="Motorstyringen i bruk" width="400"> |
+| <img src="extras/fpga%207seg%20motor.jpg" alt="Skjermbilde av oppsettet" width="400"> | <img src="extras/fpga%20motorstyring.gif" alt="Motorstyringen i bruk" width="400"> |
 
 ## Situation
 
